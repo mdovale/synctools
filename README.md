@@ -1,5 +1,8 @@
 # synctools
 
+[![PyPI](https://img.shields.io/pypi/v/synctools)](https://pypi.org/project/synctools/)
+[![tests](https://github.com/mdovale/synctools/actions/workflows/ci.yml/badge.svg)](https://github.com/mdovale/synctools/actions/workflows/ci.yml)
+
 Python tools for synchronization of multi-channel data streams via null combinations.
 
 ## Overview
@@ -36,7 +39,7 @@ pip install synctools
 ### Install from source
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/mdovale/synctools.git
 cd synctools
 pip install -e .
 ```
