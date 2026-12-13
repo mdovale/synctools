@@ -24,7 +24,7 @@ The package is designed for applications in precision metrology, interferometry,
 
 ### Requirements
 
-- Python >= 3.8
+- Python >= 3.10
 - numpy >= 1.20.0
 - scipy >= 1.7.0
 - speckit (for spectral analysis)
