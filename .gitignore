@@ -65,6 +65,9 @@ ipython_config.py
 /results/
 examples/results/
 
+### MkDocs ###
+/site/
+
 ### macOS ###
 .DS_Store
 .AppleDouble
