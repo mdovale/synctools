@@ -2,6 +2,7 @@
 
 [![PyPI](https://img.shields.io/pypi/v/synctools)](https://pypi.org/project/synctools/)
 [![tests](https://github.com/mdovale/synctools/actions/workflows/ci.yml/badge.svg)](https://github.com/mdovale/synctools/actions/workflows/ci.yml)
+[![docs](https://github.com/mdovale/synctools/actions/workflows/docs.yml/badge.svg)](https://mdovale.github.io/synctools/)
 
 Python tools for synchronization of multi-channel data streams via null combinations.
 
@@ -35,6 +36,8 @@ The package is designed for applications in precision metrology, interferometry,
 ```bash
 pip install synctools
 ```
+
+Documentation: <https://mdovale.github.io/synctools/>.
 
 ### Install from source
 

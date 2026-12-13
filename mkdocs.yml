@@ -1,0 +1,34 @@
+site_name: synctools
+site_description: Synchronization of multi-channel frequency series via null combinations
+site_url: https://mdovale.github.io/synctools/
+repo_url: https://github.com/mdovale/synctools
+repo_name: mdovale/synctools
+docs_dir: docs
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.expand
+    - toc.follow
+    - content.code.copy
+markdown_extensions:
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.superfences
+nav:
+  - Home: index.md
+  - Reference:
+      - Overview: reference/index.md
+      - sync_signals: reference/sync.md
+      - Synchronization: reference/synchronization.md
+      - FrequencyData: reference/frequency.md
+      - Clock and TimerData: reference/clocks.md
+      - TwoSignals and ThreeSignals: reference/combinations.md
+      - Conversions: reference/conversions.md
+validation:
+  links:
+    not_found: warn
+    absolute_links: ignore
+    unrecognized_links: warn
+    anchors: warn
